@@ -1,0 +1,14 @@
+Полный комплект TourismAgencyApp
+
+Приложение:
+- Form1.cs — интерфейс, навигация, просмотр таблиц, поиск, CRUD, CSV.
+- Program.cs — запуск приложения.
+- TourismAgencyApp.csproj — .NET 10 Windows Forms + Microsoft.Data.SqlClient 7.1.1.
+- TourismAgencyApp.slnx — решение Visual Studio.
+
+База данных:
+- Database/01_Create_TourismAgency.sql — 15 таблиц и ограничения.
+- Database/02_BookingProcedure.sql — транзакционная процедура бронирования.
+- Database/tourismagency.bak — пользовательская резервная копия.
+- Database/TestData_SSIS.xlsx — пользовательская книга тестовых данных.
+- Database/Archive_SQL — исходные SQL-запросы из архива пользователя.

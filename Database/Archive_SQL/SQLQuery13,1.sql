@@ -1,0 +1,6 @@
+USE TourismAgency;
+GO
+
+ALTER TABLE Destinations
+ALTER COLUMN Region NVARCHAR(255);
+GO

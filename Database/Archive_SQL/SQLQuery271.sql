@@ -1,0 +1,18 @@
+USE TourismAgency;
+GO
+
+-- Увеличиваем длину Email до 255 символов
+ALTER TABLE dbo.Clients
+ALTER COLUMN Email NVARCHAR(255) NULL;
+GO
+
+-- Проверяем структуру таблицы
+SELECT
+    COLUMN_NAME,
+    DATA_TYPE,
+    CHARACTER_MAXIMUM_LENGTH,
+    IS_NULLABLE
+FROM INFORMATION_SCHEMA.COLUMNS
+WHERE TABLE_NAME = 'Clients'
+ORDER BY ORDINAL_POSITION;
+GO

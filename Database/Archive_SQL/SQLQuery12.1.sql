@@ -1,0 +1,7 @@
+USE TourismAgency;
+GO
+
+SELECT *
+FROM Tours
+ORDER BY TourID DESC;
+GO

@@ -1,0 +1,3 @@
+SELECT COUNT(*) AS TotalRows,
+SUM(CASE WHEN Country IS NULL OR City IS NULL OR Region IS NULL THEN 1 ELSE 0 END) AS EmptyRows
+FROM Destinations;
